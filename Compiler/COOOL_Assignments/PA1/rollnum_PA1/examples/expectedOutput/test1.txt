@@ -1,0 +1,8 @@
+CLASS SimpleClass
+FIELDS
+SimpleClass::int x
+SimpleClass::int y
+OBJECT_SIZE 8
+METHODS
+SimpleClass::public int sum(int, int)
+END_CLASS

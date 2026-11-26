@@ -1,0 +1,30 @@
+public class Test extends java.lang.Object
+{
+
+    public void <init>()
+    {
+        Test r0;
+
+        r0 := @this: Test;
+
+        specialinvoke r0.<java.lang.Object: void <init>()>();
+
+        return;
+    }
+
+    public static void main(java.lang.String[])
+    {
+        java.lang.String[] r1;
+        SimpleClass $r0;
+
+        r1 := @parameter0: java.lang.String[];
+
+        $r0 = new SimpleClass;
+
+        specialinvoke $r0.<SimpleClass: void <init>()>();
+
+        virtualinvoke $r0.<SimpleClass: int sum(int,int)>(1, 2);
+
+        return;
+    }
+}
